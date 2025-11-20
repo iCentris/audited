@@ -70,7 +70,7 @@ module Audited
 
         class_attribute :audit_associated_with,   instance_writer: false
         class_attribute :audited_options,       instance_writer: false
-        class_attribute :includes_columns,      :instance_writer => false
+        class_attribute :includes_columns,      instance_writer: false
  
        if options[:includes]
           includes = Array(options[:includes]).collect(&:to_s)
